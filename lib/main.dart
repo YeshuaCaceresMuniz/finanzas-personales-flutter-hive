@@ -12,15 +12,21 @@ Future<void> main() async {
     final settings = await Hive.openBox<dynamic>('settings_v1');
     runApp(FinanceApp(store: FinanceStore(movements, settings)));
   } catch (_) {
-    runApp(const MaterialApp(
-      home: Scaffold(
+    runApp(
+      const MaterialApp(
+        home: Scaffold(
           body: Center(
-              child: Padding(
-                padding: EdgeInsets.all(24),
-                child: Text('No se pudieron abrir los datos locales. '
-                    'Cierra y vuelve a abrir la aplicación.'),
-              ))),
-    ));
+            child: Padding(
+              padding: EdgeInsets.all(24),
+              child: Text(
+                'No se pudieron abrir los datos locales. '
+                'Cierra y vuelve a abrir la aplicación.',
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
   }
 }
 
