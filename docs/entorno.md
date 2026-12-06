@@ -43,7 +43,7 @@ flutter pub get
 
 ![flutter doctor](capturas/entorno-doctor.png)
 
-![Aplicación inicial en el emulador](capturas/app-inicial.png)
+![Aplicación inicial en el emulador](capturas/app-inicial)
 
 ## Pregunta de comprensión
 **¿Qué necesita internet durante la preparación y qué podrá funcionar sin internet después de instalar la aplicación?**
