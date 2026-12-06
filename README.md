@@ -1,8 +1,8 @@
 # Mis finanzas: finanzas personales con Flutter y Hive
 
-**Autor:** Yeshua D. Cáceres Muñiz
-**Curso:** COMP2850 – Mobile Computing
-**Propósito:** aplicación móvil para registrar ingresos y gastos personales, consultar el historial, controlar un presupuesto mensual y ver reportes por categoría. Funciona sin conexión: todos los datos se guardan en el dispositivo con Hive.
+- **Autor:** Yeshua D. Cáceres Muñiz
+- **Curso:** COMP2850 – Mobile Computing
+- **Propósito:** aplicación móvil para registrar ingresos y gastos personales, consultar el historial, controlar un presupuesto mensual y ver reportes por categoría. Funciona sin conexión: todos los datos se guardan en el dispositivo con Hive.
 
 ## 1. Funciones implementadas y reglas de negocio
 
@@ -98,11 +98,11 @@ Las pruebas manuales M01–M14, con resultado real, fecha y evidencia, están en
 
 | Inicio | Formulario | Historial con filtros |
 |---|---|---|
-| ![Inicio](docs/capturas/datos-prueba.png) | ![Formulario](docs/capturas/formulario.png) | ![Historial](docs/capturas/historial-filtros.png) |
+| <img src="docs/capturas/datos-prueba.png" alt="Inicio" width="250"> | <img src="docs/capturas/formulario.png" alt="Formulario" width="250"> | <img src="docs/capturas/historial-filtros.png" alt="Historial" width="250"> |
 
 | Presupuesto | Presupuesto superado | Reportes |
 |---|---|---|
-| ![Presupuesto](docs/capturas/presupuesto.png) | ![Exceso](docs/capturas/presupuesto-excedido.png) | ![Reportes](docs/capturas/reportes.png) |
+| <img src="docs/capturas/presupuesto.png" alt="Presupuesto" width="250"> | <img src="docs/capturas/presupuesto-excedido.png" alt="Exceso" width="250"> | <img src="docs/capturas/reportes.png" alt="Reportes" width="250"> |
 
 El resto de las capturas está en [docs/capturas](docs/capturas).
 
