@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
+import 'home.dart';
 import 'store.dart';
 
 Future<void> main() async {
@@ -36,7 +37,6 @@ class FinanceApp extends StatelessWidget {
       colorScheme: ColorScheme.fromSeed(seedColor: Colors.teal),
       useMaterial3: true,
     ),
-    // Temporal (Lección 3). En la Lección 4 se reemplaza por HomePage.
-    home: const Scaffold(body: Center(child: Text('Hive listo'))),
+    home: HomePage(store: store),
   );
 }
