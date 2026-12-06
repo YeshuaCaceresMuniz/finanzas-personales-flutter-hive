@@ -7,30 +7,30 @@ Todas las secciones comparten la barra superior "Mis finanzas" (con el botón pa
 ```
 1. INICIO                         2. HISTORIAL
 +-----------------------------+   +-----------------------------+
-| Mis finanzas         [📁+]  |   | Mis finanzas         [📁+]  |
+| Mis finanzas         [+cat] |   | Mis finanzas         [+cat] |
 |      <   2026-12   >        |   |      <   2026-12   >        |
-| Totales del mes             |   | [🔍 Buscar descripción...]  |
-| [Ingresos        $1500.00]  |   | [Tipo: todos            v]  |
-| [Gastos           $575.00]  |   | [Categoría: Todas       v]  |
-| [Balance del mes  $925.00]  |   | 3 movimiento(s)             |
-| Últimos movimientos         |   | [Vivienda · $450.00   🗑]   |
-| [Vivienda · $450.00   🗑]   |   | [Transporte · $40.00  🗑]   |
-| [Transporte · $40.00  🗑]   |   | [Alimentación · $85.00 🗑]  |
+| Totales del mes             |   | [Buscar descripción...  ]   |
+| [Ingresos       $1500.00]   |   | [Tipo: todos           v]   |
+| [Gastos          $575.00]   |   | [Categoría: Todas      v]   |
+| [Balance del mes $925.00]   |   | 3 movimiento(s)             |
+| Últimos movimientos         |   | [Vivienda · $450.00     x]  |
+| [Vivienda · $450.00     x]  |   | [Transporte · $40.00    x]  |
+| [Transporte · $40.00    x]  |   | [Alimentación · $85.00  x]  |
 |                        (+)  |   |                        (+)  |
 | Inicio Historial Pres. Rep. |   | Inicio Historial Pres. Rep. |
 +-----------------------------+   +-----------------------------+
 
 3. PRESUPUESTO                    4. REPORTES
 +-----------------------------+   +-----------------------------+
-| Mis finanzas         [📁+]  |   | Mis finanzas         [📁+]  |
+| Mis finanzas         [+cat] |   | Mis finanzas         [+cat] |
 |      <   2026-12   >        |   |      <   2026-12   >        |
 | Presupuesto del mes         |   | Distribución de gastos      |
-| [Límite           $600.00]  |   | Vivienda: $450.00 (78.3%)   |
-| [Gastado          $575.00]  |   | [██████████████████░░░░]    |
-| [Disponible        $25.00]  |   | Alimentación: $85 (14.8%)   |
-| [████████████████████░]     |   | [███░░░░░░░░░░░░░░░░░░░]    |
+| [Límite          $600.00]   |   | Vivienda: $450.00 (78.3%)   |
+| [Gastado         $575.00]   |   | [##################.....]   |
+| [Disponible       $25.00]   |   | Alimentación: $85 (14.8%)   |
+| [######################.]   |   | [####...................]   |
 | Usado: 95.8%                |   | Transporte: $40 (7.0%)      |
-| ( Cambiar presupuesto )     |   | [██░░░░░░░░░░░░░░░░░░░░]    |
+| ( Cambiar presupuesto )     |   | [##.....................]   |
 |   Quitar presupuesto        |   | Gastos mes anterior $30.00  |
 |                        (+)  |   | Diferencia        $545.00   |
 | Inicio Historial Pres. Rep. |   | Inicio Historial Pres. Rep. |
@@ -39,12 +39,12 @@ Todas las secciones comparten la barra superior "Mis finanzas" (con el botón pa
 5. NUEVO / EDITAR MOVIMIENTO
 +-----------------------------+
 | <-  Nuevo movimiento        |
-| Tipo        [Gasto       v] |
+| Tipo         [Gasto     v]  |
 | Cantidad en USD [_______]   |
 |  Ejemplo: 125.50            |
 | Categoría [Alimentación v]  |
-| Fecha  06/12/2026      📅   |
-| Descripción (opcional) [__] |
+| Fecha  06/12/2026   [cal]   |
+| Descripción (opcional) [_]  |
 |                             |
 |        ( Guardar )          |
 +-----------------------------+
