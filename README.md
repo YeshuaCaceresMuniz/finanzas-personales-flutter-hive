@@ -129,7 +129,7 @@ El resto de las capturas está en [docs/capturas](docs/capturas).
 
 ## 9. Video y entrega
 
-- **Video de presentación:** [ENLACE_DEL_VIDEO]
+- **Video de presentación:** [https://youtu.be/8xmMB0WX_Ac]
 - **Etiqueta de entrega:** `v1.0.0`, en https://github.com/YeshuaCaceresMuniz/finanzas-personales-flutter-hive/releases/tag/v1.0.0
 
 ## Preguntas de comprensión
